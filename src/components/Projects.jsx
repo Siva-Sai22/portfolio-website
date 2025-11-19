@@ -11,7 +11,7 @@ const Projects = () => {
                     href="https://github.com/Siva-Sai22/Redust"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-colors group cursor-pointer block"
+                    className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-all duration-200 group cursor-pointer block hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]"
                 >
                     <h4 className="text-2xl font-black mb-2 group-hover:text-neo-yellow">Redust (Redis Clone)</h4>
                     <div className="flex flex-wrap gap-2 mb-4">
@@ -28,7 +28,7 @@ const Projects = () => {
                     href="https://github.com/Siva-Sai22/realtime-chat-app"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-colors group cursor-pointer block"
+                    className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-all duration-200 group cursor-pointer block hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]"
                 >
                     <h4 className="text-2xl font-black mb-2 group-hover:text-neo-pink">Real-time Chat App</h4>
                     <div className="flex flex-wrap gap-2 mb-4">

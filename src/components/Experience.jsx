@@ -5,7 +5,7 @@ const Experience = () => {
         <section className="h-full flex flex-col">
             <h3 className="text-3xl font-black mb-8 uppercase border-l-8 border-neo-cyan pl-4">Experience</h3>
 
-            <div className="neo-card relative flex-grow flex flex-col">
+            <div className="neo-card relative flex-grow flex flex-col hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all duration-200">
                 <div className="absolute -top-4 -right-4 bg-neo-pink border-2 border-black px-4 py-1 font-bold shadow-neo transform rotate-2">
                     Internship
                 </div>
