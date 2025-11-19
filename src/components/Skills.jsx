@@ -10,12 +10,12 @@ const Skills = () => {
                     <h4 className="text-xl font-black mb-4 border-b-2 border-black pb-2">Languages & Frameworks</h4>
                     <div className="space-y-4">
                         <div>
-                            <p className="font-bold mb-2">Languages:</p>
-                            <p className="font-mono text-sm">C, C++, Java, JavaScript, TypeScript, Rust</p>
+                            <p className="font-black mb-2 text-lg">Languages:</p>
+                            <p className="font-mono font-bold text-base">C, C++, Java, JavaScript, TypeScript, Rust</p>
                         </div>
                         <div>
-                            <p className="font-bold mb-2">Frameworks & Tools:</p>
-                            <p className="font-mono text-sm">React, Next.js, Node.js, Express, PostgreSQL, Prisma</p>
+                            <p className="font-black mb-2 text-lg">Frameworks & Tools:</p>
+                            <p className="font-mono font-bold text-base">React, Next.js, Node.js, Express, PostgreSQL, Prisma</p>
                         </div>
                     </div>
                 </div>
@@ -27,18 +27,18 @@ const Skills = () => {
                             <span>Problems Solved</span>
                             <span className="bg-neo-yellow px-2 border border-black">800+</span>
                         </div>
-                        <div className="flex justify-between items-center bg-white p-2 border-2 border-black">
+                        <a href="https://codeforces.com/profile/siva_sai_0" target="_blank" rel="noopener noreferrer" className="flex justify-between items-center bg-white p-2 border-2 border-black hover:bg-gray-100 cursor-pointer transition-colors">
                             <span>Codeforces</span>
                             <span className="text-blue-600">Expert</span>
-                        </div>
-                        <div className="flex justify-between items-center bg-white p-2 border-2 border-black">
+                        </a>
+                        <a href="https://www.codechef.com/users/siva_sai_0" target="_blank" rel="noopener noreferrer" className="flex justify-between items-center bg-white p-2 border-2 border-black hover:bg-gray-100 cursor-pointer transition-colors">
                             <span>CodeChef</span>
                             <span className="text-purple-600">4 Star</span>
-                        </div>
-                        <div className="flex justify-between items-center bg-white p-2 border-2 border-black">
+                        </a>
+                        <a href="https://leetcode.com/Siva_Sai_/" target="_blank" rel="noopener noreferrer" className="flex justify-between items-center bg-white p-2 border-2 border-black hover:bg-gray-100 cursor-pointer transition-colors">
                             <span>LeetCode</span>
                             <span className="text-orange-600">Knight</span>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>

@@ -9,13 +9,36 @@ import Achievements from './components/Achievements'
 function App() {
   return (
     <div className="min-h-screen bg-neo-white p-4 md:p-8 lg:p-16 font-sans selection:bg-neo-yellow selection:text-black">
-      <div className="max-w-4xl mx-auto">
-        <Hero />
-        <Education />
-        <Experience />
-        <Projects />
-        <Skills />
-        <Achievements />
+      <div className="max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+          {/* Hero Section - Spans full width */}
+          <div className="lg:col-span-2">
+            <Hero />
+          </div>
+
+          {/* Education & Experience - Side by Side */}
+          <div className="h-full">
+            <Education />
+          </div>
+          <div className="h-full">
+            <Experience />
+          </div>
+
+          {/* Projects - Spans full width */}
+          <div className="lg:col-span-2">
+            <Projects />
+          </div>
+
+          {/* Skills & Achievements - Side by Side */}
+          <div className="h-full">
+            <Skills />
+          </div>
+          <div className="h-full">
+            <Achievements />
+          </div>
+
+        </div>
 
         <footer className="mt-20 text-center pb-10 border-t-4 border-black pt-10">
           <p className="font-mono font-bold mb-6 text-2xl">Ready to collaborate?</p>

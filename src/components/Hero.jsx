@@ -10,7 +10,7 @@ const Hero = () => {
                 <h2 className="text-xl md:text-2xl font-bold mb-4 font-mono border-b-4 border-black inline-block pb-1">
                     Software Development Engineer | IIT ISM Dhanbad '26
                 </h2>
-                <p className="text-lg md:text-xl font-medium max-w-2xl mb-6 leading-relaxed">
+                <p className="text-lg md:text-xl font-mono font-bold max-w-2xl mb-6 leading-relaxed border-l-4 border-black pl-4">
                     "Engineering high-performance systems in Rust & C++. Expert on Codeforces, Knight on LeetCode."
                 </p>
 

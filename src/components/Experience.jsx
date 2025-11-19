@@ -2,10 +2,10 @@ import React from 'react';
 
 const Experience = () => {
     return (
-        <section className="mb-16">
+        <section className="h-full flex flex-col">
             <h3 className="text-3xl font-black mb-8 uppercase border-l-8 border-neo-cyan pl-4">Experience</h3>
 
-            <div className="neo-card relative">
+            <div className="neo-card relative flex-grow flex flex-col">
                 <div className="absolute -top-4 -right-4 bg-neo-pink border-2 border-black px-4 py-1 font-bold shadow-neo transform rotate-2">
                     Internship
                 </div>
@@ -20,7 +20,7 @@ const Experience = () => {
                     </span>
                 </div>
 
-                <ul className="list-disc list-inside space-y-3 font-medium">
+                <ul className="list-disc list-inside space-y-3 font-medium flex-grow">
                     <li className="pl-2">
                         Optimized core address validation API, reducing payload size by <span className="bg-neo-yellow px-1 border border-black font-bold">40%</span>.
                     </li>
