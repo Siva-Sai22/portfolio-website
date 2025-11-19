@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neo-white text-neo-black font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-mono font-bold;
+  }
+}
+
+@layer components {
+  .neo-card {
+    @apply border-2 border-neo-black bg-white shadow-neo p-6;
+  }
+  .neo-btn {
+    @apply border-2 border-neo-black bg-neo-yellow px-6 py-2 font-mono font-bold shadow-neo transition-all active:shadow-none active:translate-x-[4px] active:translate-y-[4px] hover:bg-neo-pink hover:text-white;
+  }
+  .neo-input {
+    @apply border-2 border-neo-black bg-white p-3 font-mono shadow-neo focus:outline-none focus:ring-0;
+  }
+}

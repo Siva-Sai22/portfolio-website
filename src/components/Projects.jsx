@@ -1,0 +1,38 @@
+import React from 'react';
+
+const Projects = () => {
+    return (
+        <section className="mb-16">
+            <h3 className="text-3xl font-black mb-8 uppercase border-l-8 border-neo-yellow pl-4">Projects</h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {/* Project 1 */}
+                <div className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-colors group">
+                    <h4 className="text-2xl font-black mb-2 group-hover:text-neo-yellow">Redust (Redis Clone)</h4>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                        <span className="text-xs font-bold border border-black px-2 py-1 bg-neo-cyan text-black group-hover:border-white">Rust</span>
+                        <span className="text-xs font-bold border border-black px-2 py-1 bg-neo-cyan text-black group-hover:border-white">Tokio</span>
+                    </div>
+                    <p className="mb-4 flex-grow">
+                        A high-performance, async in-memory database implementing Atomic transactions, Pub/Sub, and Master-Slave replication. Used Single Responsibility Principle and Command pattern.
+                    </p>
+                </div>
+
+                {/* Project 2 */}
+                <div className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-colors group">
+                    <h4 className="text-2xl font-black mb-2 group-hover:text-neo-pink">Real-time Chat App</h4>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                        <span className="text-xs font-bold border border-black px-2 py-1 bg-neo-pink text-black group-hover:border-white">Next.js</span>
+                        <span className="text-xs font-bold border border-black px-2 py-1 bg-neo-pink text-black group-hover:border-white">TypeScript</span>
+                        <span className="text-xs font-bold border border-black px-2 py-1 bg-neo-pink text-black group-hover:border-white">Prisma</span>
+                    </div>
+                    <p className="mb-4 flex-grow">
+                        Full-stack app with sub-300ms latency using WebSockets. Implemented layered backend architecture and Dependency Inversion Principle.
+                    </p>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+export default Projects;
