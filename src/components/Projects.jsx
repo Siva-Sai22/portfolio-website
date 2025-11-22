@@ -25,7 +25,7 @@ const Projects = () => {
 
                 {/* Project 2 */}
                 <a
-                    href="https://github.com/Siva-Sai22/realtime-chat-app"
+                    href="https://github.com/Siva-Sai22/Chat-app-backend"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="neo-card flex flex-col h-full hover:bg-neo-black hover:text-white transition-all duration-200 group cursor-pointer block hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]"

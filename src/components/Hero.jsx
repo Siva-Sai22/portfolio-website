@@ -11,7 +11,7 @@ const Hero = () => {
                     Software Development Engineer | IIT ISM Dhanbad '26
                 </h2>
                 <p className="text-lg md:text-xl font-mono font-bold max-w-2xl mb-6 leading-relaxed border-l-4 border-black pl-4">
-                    "Engineering high-performance systems in Rust & C++. Expert on Codeforces, Knight on LeetCode."
+                    "Architecting high-performance backends and reactive UIs. Fluent in Rust, C++, and the entire JavaScript ecosystem"
                 </p>
 
                 <div className="flex flex-wrap gap-4">
